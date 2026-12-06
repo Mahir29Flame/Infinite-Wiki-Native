@@ -71,3 +71,5 @@ npm run tauri-build
 
 - **Original concept/demo:** Infinite Wiki in Google AI Studio by Dev Valladares (@dev_valladares)
 - **This repository:** Windows PC port by Mahir29Flame using Tauri
+
+[![Hits](https://hits.sh/github.com/Mahir29Flame/Infinite-Wiki-Native.svg?label=Views)](https://hits.sh/github.com/Mahir29Flame/Infinite-Wiki-Native/)
